@@ -16,6 +16,7 @@ this formula will output TRUE if the diff is actually identical or if the diff i
 * =OR(C3=D3,AND((LEFT(C3,(FIND(" ",C3)-1))=LEFT(D3,(FIND(" ",D3)-1))),LEFT(C3,1)="$"))
 
 TODO: 
+* don't override changes to database after modifying yes/discard
 * add overage to quarters following Q1 if any quarters don't use up the city quarterly fund limit.
 * overage limits per quarter test
 * if a client was out of city but moved in city whether within the quarter or the next quarter the program will add the Address Listing for the latest city address and should double count them as both unduplicated resident, unduplicated resident category, and unduplicated program
