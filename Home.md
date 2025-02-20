@@ -5,6 +5,7 @@ DEPLOY TODO
 * Update version number
 * eslint, prettier
 * npm-check-updates https://stackoverflow.com/questions/16073603/how-can-i-update-each-dependency-in-package-json-to-the-latest-version
+* update QUnit
 * hide TESTS sheet
 * copy over to templates folder
 * download as .xlsx, upload to github
